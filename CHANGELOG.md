@@ -7,6 +7,17 @@ Before 1.0, a minor version may contain breaking changes; each is marked **Break
 
 ## [Unreleased]
 
+## [0.2.2] - 2026-11-30
+
+A routine dependency refresh, not a security fix: the SDK's own code is
+unchanged.
+
+### Changed
+
+- Dependencies: `github.com/PuerkitoBio/goquery` v1.14.0 (from v1.13.0),
+  `github.com/andybalholm/brotli` v1.3.0 (from v1.2.8) and `golang.org/x/text`
+  v0.44.0 (from v0.43.0).
+
 ## [0.2.1] - 2026-11-15
 
 ### Added
@@ -205,7 +216,8 @@ It requires Go 1.26.9 or newer.
   a `.gitleaks.toml` or `.gitleaksignore`.
 - The User-Agent is exactly `sdo-sdk-go/<version>`; the SDK sends no telemetry.
 
-[Unreleased]: https://github.com/scrape-do/sdo-go/compare/v0.2.1...HEAD
+[Unreleased]: https://github.com/scrape-do/sdo-go/compare/v0.2.2...HEAD
+[0.2.2]: https://github.com/scrape-do/sdo-go/compare/v0.2.1...v0.2.2
 [0.2.1]: https://github.com/scrape-do/sdo-go/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/scrape-do/sdo-go/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/scrape-do/sdo-go/releases/tag/v0.1.0
