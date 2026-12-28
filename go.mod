@@ -1,6 +1,6 @@
 module github.com/scrape-do/sdo-go
 
-go 1.26.9
+go 1.26.12
 
 require (
 	github.com/PuerkitoBio/goquery v1.14.0
