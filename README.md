@@ -45,7 +45,7 @@ func main() {
 }
 ```
 
-Go 1.26.9 or newer is required.
+Go 1.26.12 or newer is required.
 
 ## Method, body and headers
 

@@ -15,7 +15,7 @@ Thanks for your interest in improving `sdo-go`, the official Go SDK for Scrape.d
 
 ## Prerequisites
 
-- **Go 1.26.9 or newer** (the `go` directive in `go.mod`; CI tests 1.26 and 1.27, the two supported releases). Check with `go version`; do not use features that raise the minimum.
+- **Go 1.26.12 or newer** (the `go` directive in `go.mod`; CI tests 1.26 and 1.27, the two supported releases). Check with `go version`; do not use features that raise the minimum.
 - A POSIX-ish shell for the commands below. Everything works from the repo root.
 
 Clone and verify a clean baseline before you change anything:
