@@ -7,6 +7,8 @@ Before 1.0, a minor version may contain breaking changes; each is marked **Break
 
 ## [Unreleased]
 
+## [0.2.3] - 2026-12-30
+
 ### Security
 
 - Requires Go 1.26.12 or newer (from 1.26.9). The 1.26.9 standard library has
@@ -15,6 +17,12 @@ Before 1.0, a minor version may contain breaking changes; each is marked **Break
   `crypto/x509` (GO-2026-6809). The SDK's own code is unchanged. A module
   that imports the SDK needs `go 1.26.12` or newer in its own `go.mod`;
   `go get` and `go mod tidy` raise it.
+
+### Changed
+
+- Dependencies: `golang.org/x/text` v0.45.0 (from v0.44.0) and the indirect
+  `golang.org/x/net` v0.65.0 (from v0.62.0, which carried GO-2026-7051 and
+  GO-2026-7052; neither was reachable from the SDK).
 
 ## [0.2.2] - 2026-11-30
 
@@ -225,7 +233,8 @@ It requires Go 1.26.9 or newer.
   a `.gitleaks.toml` or `.gitleaksignore`.
 - The User-Agent is exactly `sdo-sdk-go/<version>`; the SDK sends no telemetry.
 
-[Unreleased]: https://github.com/scrape-do/sdo-go/compare/v0.2.2...HEAD
+[Unreleased]: https://github.com/scrape-do/sdo-go/compare/v0.2.3...HEAD
+[0.2.3]: https://github.com/scrape-do/sdo-go/compare/v0.2.2...v0.2.3
 [0.2.2]: https://github.com/scrape-do/sdo-go/compare/v0.2.1...v0.2.2
 [0.2.1]: https://github.com/scrape-do/sdo-go/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/scrape-do/sdo-go/compare/v0.1.0...v0.2.0
