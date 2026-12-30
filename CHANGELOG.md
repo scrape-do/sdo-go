@@ -12,7 +12,9 @@ Before 1.0, a minor version may contain breaking changes; each is marked **Break
 - Requires Go 1.26.12 or newer (from 1.26.9). The 1.26.9 standard library has
   five vulnerabilities that govulncheck finds reachable from the SDK: four in
   `net/http` (GO-2026-6859, GO-2026-7049, GO-2026-7051, GO-2026-7052) and one in
-  `crypto/x509` (GO-2026-6809). The SDK's own code is unchanged.
+  `crypto/x509` (GO-2026-6809). The SDK's own code is unchanged. A module
+  that imports the SDK needs `go 1.26.12` or newer in its own `go.mod`;
+  `go get` and `go mod tidy` raise it.
 
 ## [0.2.2] - 2026-11-30
 
